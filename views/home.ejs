@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%-include('./partials/head.ejs') %>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    
+</head>
+<body>
+    <%- include('./partials/nav.ejs') %>
+    
+<div class="container mt-3 row row-cols-4">    
+    <!-- search grid on bootstrap and add these class accordingly -->
+
+    <% blogs.forEach(blog => { %>
+        <div class="col"> 
+
+            <div class="card " style="width: 18rem;">
+            <div class="card-body ">
+                <img src="<%= blog.coverpic%>" class="card-img-top">
+              <h5 class="card-title"><%= blog.title %></h5>          
+              <a href="/blog/<%= blog._id %>" class="btn btn-primary">View</a>
+            </div>
+
+        </div>
+        
+          </div>
+    <% }) %>
+
+</div>
+    
+    
+    <%- include('./partials/script.ejs') %>
+</body>
+</html>

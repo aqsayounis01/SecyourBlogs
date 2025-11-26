@@ -1,0 +1,18 @@
+Home page:
+To include Bootstrap> goto bootstrap website > copylink and script tag and paste in home.ejs 
+(but we need to include this code in all the pages so it is not the best practice
+, we need to use partials)
+-> create a 'partials' dir> create file like 'head.ejs','script.ejs'> write the code as in their tag and remove the code from the actual file (home.ejs)
+-> now to include the code in the home.ejs--> <%- include('./partials/head') %>
+-> same in scripts tag, now we can do the same in all the pages 
+
+-> npm i nodemon -D : it is dev dependency (means it is only used in development and not in production, so in production its size will be less)
+(we can check in package.json)
+
+-> in package.json-> scripts>"start":"node index.js"   (for production because there you dont need to restart the server)
+"dev":"nodemon index.js" 
+-> to run the app here : npm run dev
+
+--> Nav bar (bootstrap)-> search nav bar and choose the one you want, copy paste its code 
+(dark mode-> on left panel> color schemes> include data-bs-themes in nav tag)
+(change the texts)

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <%- include('./partials/head.ejs') %>
+    <title>Add Blog</title>
+  </head>
+
+  <body>
+    <%- include('./partials/nav.ejs') %>
+
+    <div class="container mt-3">
+
+    <form action="/blog" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+          <label for="coverpic" class="form-label">Cover Pic</label>
+          <input type="file" name="coverpic" class="form-control" id="coverpic" aria-describedby="coverHelp">
+        </div>
+        <div class="mb-3">
+          <label for="title" class="form-label">Title</label>
+          <input type="text" name="title" class="form-control" id="title">
+        </div>
+        <div class="mb-3 form-check">
+         
+          <label class="form-check-label" for="body">Body</label>
+          <textarea  class="form-control" name="body" id="body" ></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+
+</div>
+    
+
+    <%- include('./partials/script.ejs') %>
+  </body>
+</html>
